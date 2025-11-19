@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلطنة عُمان - التراث والثقافة والاقتصاد</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* أنماط عامة */
+        :root {
+            --primary-color: #008000;
+            --secondary-color: #d22630;
+            --accent-color: #ffd700;
+            --text-color: #333;
+            --light-bg: #f5f5f5;
+            --white: #ffffff;
+            --shadow: 0 5px 15px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            transition: var(--transition);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            margin: 15px auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+        
+        /* رأس الصفحة */
+        header {
+            background: linear-gradient(to right, var(--secondary-color), var(--white), var(--primary-color));
+            color: var(--text-color);
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 60px;
+            margin-left: 15px;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+        }
+        
+        /* شريط التنقل */
+        .navbar {
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin: 0 10px;
+            position: relative;
+        }
+        
+        .nav-links li a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-links li a i {
+            margin-left: 5px;
+        }
+        
+        .nav-links li a:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+        
+        .nav-links li.active a {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+        
+        .language-switcher {
+            margin-right: 20px;
+        }
+        
+        .lang-btn {
+            background: none;
+            border: 1px solid var(--primary-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: bold;
+        }
+        
+        .lang-btn:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+        
+        /* قسم البطل */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://peregrinetreks.com/wp-content/uploads/2024/09/Al-Hajar-mountains.webp');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+        }
+        
+        .hero-content h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+        }
+        
+        /* قسم المحافظات */
+        .governorates {
+            background-color: var(--white);
+        }
+        
+        .governorate-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .governorate-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .governorate-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .governorate-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .governorate-content {
+            padding: 20px;
+        }
+        
+        .governorate-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        /* قسم العيد الوطني */
+        .national-day {
+            background-color: var(--light-bg);
+        }
+        
+        .celebration-info {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .celebration-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .celebration-text ul {
+            margin: 20px 0;
+            padding-right: 20px;
+        }
+        
+        .celebration-text li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .celebration-text li::before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .celebration-media {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            flex-direction: column;
+            gap: 15px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .celebration-media i {
+            font-size: 3rem;
+            color: var(--accent-color);
+        }
+        
+        /* قسم التراث */
+        .heritage {
+            background-color: var(--white);
+        }
+        
+        .heritage-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .heritage-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .heritage-gallery {
+            flex: 1;
+            min-width: 300px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .heritage-item {
+            height: 150px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            background-size: cover;
+            background-position: center;
+            transition: var(--transition);
+        }
+        
+        .heritage-item:hover {
+            transform: scale(1.05);
+        }
+        
+        /* قسم السياحة */
+        .tourism {
+            background-color: var(--light-bg);
+        }
+        
+        .tourism-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .tourism-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .tourism-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .tourism-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .tourism-content {
+            padding: 20px;
+        }
+        
+        .tourism-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        /* قسم الاقتصاد */
+        .economy {
+            background-color: var(--white);
+        }
+        
+        .economy-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .economy-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .economy-stats {
+            flex: 1;
+            min-width: 300px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .stat-card {
+            background-color: var(--light-bg);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .stat-card i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .stat-card h3 {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+        
+        /* الصفحات الإضافية */
+        .page {
+            display: none;
+            padding-top: 40px;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        .page-header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .page-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .page-content {
+            padding: 60px 0;
+        }
+        
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transition);
+        }
+        
+        .back-btn:hover {
+            color: var(--secondary-color);
+        }
+        
+        .back-btn i {
+            margin-right: 8px;
+        }
+        
+        /* تذييل الصفحة */
+        footer {
+            background-color: #222;
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: var(--accent-color);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--primary-color);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-color);
+            padding-right: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: #333;
+            border-radius: 50%;
+            color: var(--white);
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* تصميم متجاوب */
+        @media (max-width: 992px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                background-color: var(--white);
+                width: 100%;
+                flex-direction: column;
+                box-shadow: var(--shadow);
+                padding: 20px;
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin: 10px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-content h2 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+            
+            .section-padding {
+                padding: 60px 0;
+            }
+            
+            .celebration-info, .heritage-content, .economy-content {
+                flex-direction: column;
+            }
+            
+            .heritage-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* أنماط للنسخة الإنجليزية */
+        body[dir="ltr"] {
+            text-align: left;
+        }
+        
+        body[dir="ltr"] .section-title::after {
+            margin: 15px 0;
+        }
+        
+        body[dir="ltr"] .nav-links li a i {
+            margin-left: 0;
+            margin-right: 5px;
+        }
+        
+        body[dir="ltr"] .logo img {
+            margin-left: 0;
+            margin-right: 15px;
+        }
+        
+        body[dir="ltr"] .footer-section h3::after {
+            right: auto;
+            left: 0;
+        }
+        
+        body[dir="ltr"] .footer-links a:hover {
+            padding-right: 0;
+            padding-left: 5px;
+        }
+        
+        body[dir="ltr"] .celebration-text ul {
+            padding-right: 0;
+            padding-left: 20px;
+        }
+        
+        body[dir="ltr"] .celebration-text li::before {
+            margin-left: 0;
+            margin-right: -1em;
+        }
+        
+        body[dir="ltr"] .back-btn i {
+            margin-right: 0;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- رأس الصفحة -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <!-- يمكن إضافة شعار هنا -->
+                    <div style="width: 60px; height: 60px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-left: 15px;" class="logo-text">عُمان</div>
+                    <h1 class="logo-title">سلطنة عُمان</h1>
+                </div>
+                
+                <div class="navbar">
+                    <div class="language-switcher">
+                        <button class="lang-btn" id="langToggle">EN</button>
+                    </div>
+                    
+                    <ul class="nav-links">
+                        <li class="active"><a href="#home" data-page="home"><i class="fas fa-home"></i> <span class="nav-text">الرئيسية</span></a></li>
+                        <li><a href="#governorates" data-page="governorates"><i class="fas fa-map-marked-alt"></i> <span class="nav-text">المحافظات</span></a></li>
+                        <li><a href="#national-day" data-page="national-day"><i class="fas fa-flag"></i> <span class="nav-text">العيد الوطني</span></a></li>
+                        <li><a href="#heritage" data-page="heritage"><i class="fas fa-landmark"></i> <span class="nav-text">التراث</span></a></li>
+                        <li><a href="#tourism" data-page="tourism"><i class="fas fa-camera"></i> <span class="nav-text">السياحة</span></a></li>
+                        <li><a href="#economy" data-page="economy"><i class="fas fa-chart-line"></i> <span class="nav-text">الاقتصاد</span></a></li>
+                        <li><a href="#contact" data-page="contact"><i class="fas fa-envelope"></i> <span class="nav-text">اتصل بنا</span></a></li>
+                    </ul>
+                    
+                    <button class="mobile-menu-btn" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- الصفحة الرئيسية -->
+    <main id="home" class="page active">
+        <!-- قسم البطل -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">مرحباً بكم في سلطنة عُمان</h2>
+                    <p class="hero-subtitle">بلد السلام والتراث والتطور، حيث تلتقي الأصالة بالمعاصرة في تناغم رائع</p>
+                    <a href="#governorates" class="btn explore-btn">استكشف عُمان</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- قسم المحافظات -->
+        <section id="governorates" class="governorates section-padding">
+            <div class="container">
+                <h2 class="section-title governorates-title">محافظات سلطنة عُمان</h2>
+                <div class="governorate-grid">
+                    <!-- سيتم إضافة المحافظات ديناميكياً -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- قسم العيد الوطني -->
+        <section id="national-day" class="national-day section-padding">
+            <div class="container">
+                <h2 class="section-title national-day-title">العيد الوطني العُماني</h2>
+                <div class="celebration-info">
+                    <div class="celebration-text">
+                        <p class="national-day-text-1">يحتفل الشعب العُماني بالعيد الوطني في 20 نوفمبر من كل عام، وهو ذكرى تولي جلالة السلطان هيثم بن طارق - حفظه الله - مقاليد الحكم في البلاد.</p>
+                        <p class="national-day-text-2">يعتبر هذا اليوم مناسبة وطنية غالية على قلوب جميع العُمانيين، حيث تتزين الشوارع والمباني بالأعلام والزينة، وتقام الاحتفالات والفعاليات في جميع أنحاء السلطنة.</p>
+                        <p class="national-day-text-3">تشمل الاحتفالات بالعيد الوطني:</p>
+                        <ul class="national-day-list">
+                            <li class="celebration-item-1">العروض العسكرية والاستعراضات</li>
+                            <li class="celebration-item-2">العروض الفلكلورية والتراثية</li>
+                            <li class="celebration-item-3">المسابقات الثقافية والرياضية</li>
+                            <li class="celebration-item-4">الألعاب النارية والحفلات الموسيقية</li>
+                            <li class="celebration-item-5">المعارض الفنية والتراثية</li>
+                        </ul>
+                        <a href="#" class="btn national-day-btn" id="national-day-btn">اعرف المزيد</a>
+                    </div>
+                    <div class="celebration-media">
+                        <i class="fas fa-images"></i>
+                        <h3>صور احتفالات العيد الوطني</h3>
+                        <p>استمتع بمشاهدة أجمل اللحظات من الاحتفالات</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- قسم التراث -->
+        <section id="heritage" class="heritage section-padding">
+            <div class="container">
+                <h2 class="section-title heritage-title">التراث العُماني</h2>
+                <div class="heritage-content">
+                    <div class="heritage-text">
+                        <p class="heritage-text-1">يتميز التراث العُماني بتنوعه وغناه، حيث يحافظ العُمانيون على تقاليدهم وهويتهم الثقافية عبر الأجيال. تشمل مظاهر التراث:</p>
+                        <ul class="heritage-list">
+                            <li class="heritage-item-1">الحرف التقليدية مثل صناعة الفخار والنسيج والفضيات</li>
+                            <li class="heritage-item-2">العمارة العُمانية المميزة في القلاع والحصون</li>
+                            <li class="heritage-item-3">الموسيقى والفنون الشعبية مثل الرزحة والعازي</li>
+                            <li class="heritage-item-4">الأزياء التقليدية مثل الدشداشة والعباءة</li>
+                            <li class="heritage-item-5">المأكولات الشعبية مثل الشواء والهريس</li>
+                        </ul>
+                        <p class="heritage-text-2">تولي الحكومة العُمانية اهتماماً كبيراً للحفاظ على التراث الثقافي من خلال المتاحف والمهرجانات والأنشطة الثقافية المختلفة.</p>
+                        <a href="#" class="btn heritage-btn" id="heritage-btn">استكشف التراث</a>
+                    </div>
+                    <div class="heritage-gallery">
+                        <div class="heritage-item" style="background-image: url('https://travelindigenous.com/wp-content/uploads/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D8%AE%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-02.webp')"></div>
+                        <div class="heritage-item" style="background-image: url('https://www.aljazeera.net/wp-content/uploads/2019/08/2c316077-6626-4196-8ebe-b42db8dd2e32.jpeg?quality=80')"></div>
+                        <div class="heritage-item" style="background-image: url('https://www.aljazeera.net/wp-content/uploads/2018/01/be3d0dc4-c8d2-4603-a688-cf3224144eaa.jpeg')"></div>
+                        <div class="heritage-item" style="background-image: url('https://www.alkhaleej.ae/sites/default/files/migrated/bd580ddc-c763-4488-84df-c88df495c0b9.jpg')"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- قسم السياحة -->
+        <section id="tourism" class="tourism section-padding">
+            <div class="container">
+                <h2 class="section-title tourism-title">السياحة في عُمان</h2>
+                <div class="tourism-grid">
+                    <!-- سيتم إضافة معالم سياحية ديناميكياً -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- قسم الاقتصاد -->
+        <section id="economy" class="economy section-padding">
+            <div class="container">
+                <h2 class="section-title economy-title">الاقتصاد العُماني</h2>
+                <div class="economy-content">
+                    <div class="economy-text">
+                        <p class="economy-text-1">يشهد الاقتصاد العُماني تطوراً ملحوظاً في إطار رؤية عُمان 2040 التي تهدف إلى تنويع مصادر الدخل وتقليل الاعتماد على النفط.</p>
+                        <p class="economy-text-2">تشمل القطاعات الاقتصادية الرئيسية في عُمان:</p>
+                        <ul class="economy-list">
+                            <li class="economy-item-1">قطاع النفط والغاز الذي يشكل العمود الفقري للاقتصاد</li>
+                            <li class="economy-item-2">السياحة والتراث الثقافي</li>
+                            <li class="economy-item-3">اللوجستيات والنقل</li>
+                            <li class="economy-item-4">الصناعة والتصنيع</li>
+                            <li class="economy-item-5">الزراعة والثروة السمكية</li>
+                            <li class="economy-item-6">التعدين والموارد الطبيعية</li>
+                        </ul>
+                        <p class="economy-text-3">تسعى الحكومة العُمانية إلى جذب الاستثمارات الأجنبية وتطوير البنية التحتية لتحقيق نمو اقتصادي مستدام.</p>
+                        <a href="#" class="btn economy-btn" id="economy-btn">اعرف المزيد</a>
+                    </div>
+                    <div class="economy-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-oil-well"></i>
+                            <h3 class="stat-value">68%</h3>
+                            <p class="stat-desc stat-oil-desc">مساهمة النفط في الناتج المحلي</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-plane"></i>
+                            <h3 class="stat-value">3.5M</h3>
+                            <p class="stat-desc stat-tourists-desc">عدد السياح سنوياً</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-industry"></i>
+                            <h3 class="stat-value">17%</h3>
+                            <p class="stat-desc stat-industry-desc">مساهمة الصناعة في الناتج المحلي</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-fish"></i>
+                            <h3 class="stat-value">200K</h3>
+                            <p class="stat-desc stat-fish-desc">طن من الأسماك سنوياً</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- صفحة التراث التفصيلية -->
+    <div id="heritage-detail" class="page">
+        <div class="page-header">
+            <div class="container">
+                <h2 class="heritage-detail-title">التراث العُماني</h2>
+                <p class="heritage-detail-subtitle">اكتشف ثراء التراث الثقافي العُماني وتنوعه</p>
+            </div>
+        </div>
+        
+        <div class="page-content">
+            <div class="container">
+                <a href="#" class="back-btn" id="back-from-heritage"><i class="fas fa-arrow-right"></i> <span class="back-text">العودة إلى التراث</span></a>
+                
+                <div class="heritage-detail">
+                    <div class="section-padding">
+                        <h3 class="section-title crafts-title">الحرف التقليدية</h3>
+                        <div class="heritage-content">
+                            <div class="heritage-text">
+                                <p class="crafts-text-1">تعتبر الحرف التقليدية في عُمان جزءاً لا يتجزأ من الهوية الوطنية، حيث تمثل تراثاً حياً ينقله الأجداد إلى الأحفاد. تشمل هذه الحرف:</p>
+                                <ul class="crafts-list">
+                                    <li class="craft-item-1"><strong class="craft-strong-1">صناعة الفخار:</strong> تتركز في ولاية بهلاء حيث يصنع الفخار بأشكل وأحجام مختلفة باستخدام الطين المحلي.</li>
+                                    <li class="craft-item-2"><strong class="craft-strong-2">صناعة النسيج:</strong> تشتهر بها ولاية نزوى وولايات أخرى، حيث يتم نسج الأقمشة القطنية والصوفية باستخدام الأنوال التقليدية.</li>
+                                    <li class="craft-item-3"><strong class="craft-strong-3">صناعة الحلي والفضيات:</strong> تميزت بها ولاية صحار، حيث يصنع الحرفيون الخواتم والأساور والخناجر المزخرفة.</li>
+                                    <li class="craft-item-4"><strong class="craft-strong-4">صناعة السفن:</strong> تمثل تراثاً بحرياً عريقاً في ولاية صور وولايات الساحل، حيث يتم بناء السفن الخشبية باستخدام تقنيات تقليدية.</li>
+                                </ul>
+                            </div>
+                            <div class="heritage-gallery">
+                                <div class="heritage-item" style="background-image: url('https://travelindigenous.com/wp-content/uploads/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D8%AE%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-02.webp')"></div>
+                                <div class="heritage-item" style="background-image: url('https://www.aljazeera.net/wp-content/uploads/2019/08/2c316077-6626-4196-8ebe-b42db8dd2e32.jpeg?quality=80')"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="section-padding" style="background-color: var(--light-bg);">
+                        <h3 class="section-title arts-title">الفنون الشعبية</h3>
+                        <div class="heritage-content">
+                            <div class="heritage-gallery">
+                                <div class="heritage-item" style="background-image: url('https://www.aljazeera.net/wp-content/uploads/2018/01/be3d0dc4-c8d2-4603-a688-cf3224144eaa.jpeg')"></div>
+                                <div class="heritage-item" style="background-image: url('https://www.alkhaleej.ae/sites/default/files/migrated/bd580ddc-c763-4488-84df-c88df495c0b9.jpg')"></div>
+                            </div>
+                            <div class="heritage-text">
+                                <p class="arts-text-1">تتميز الفنون الشعبية العُمانية بتنوعها وارتباطها بالمناسبات الاجتماعية والدينية. من أبرز هذه الفنون:</p>
+                                <ul class="arts-list">
+                                    <li class="art-item-1"><strong class="art-strong-1">الرزحة:</strong> فن حربي يؤدى بالسيوف والطبول، ويرتبط بالمناسبات الوطنية والدينية.</li>
+                                    <li class="art-item-2"><strong class="art-strong-2">العازي:</strong> فن شعري غنائي يمجد البطولة والشجاعة، ويؤدى في المناسبات الخاصة.</li>
+                                    <li class="art-item-3"><strong class="art-strong-3">التغرود:</strong> فن إبل تراثي مرتبط بتربية الإبل والمناسبات المرتبطة بها.</li>
+                                    <li class="art-item-4"><strong class="art-strong-4">الهمبل:</strong> فن نسائي يؤدى في الأعراس والمناسبات النسائية.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-padding">
+                        <h3 class="section-title food-title">المأكولات الشعبية</h3>
+                        <div class="heritage-content">
+                            <div class="heritage-text">
+                                <p class="food-text-1">تتميز المأكولات العُمانية بنكهاتها الفريدة ومكوناتها المحلية التي تعكس البيئة والثقافة العُمانية:</p>
+                                <ul class="food-list">
+                                    <li class="food-item-1"><strong class="food-strong-1">الهريس:</strong> طبق شعبي يصنع من القمح واللحم المطبوخ لفترة طويلة.</li>
+                                    <li class="food-item-2"><strong class="food-strong-2">الشواء:</strong> لحم مشوي بطريقة تقليدية مع تتبيلة خاصة.</li>
+                                    <li class="food-item-3"><strong class="food-strong-3">المقلو:</strong> أرز مطبوخ مع اللحم أو الدجاج والبهارات العُمانية.</li>
+                                    <li class="food-item-4"><strong class="food-strong-4">الخبز العُماني:</strong> خبز رقيق يطهى على الصاج ويقدم مع مختلف الأطباق.</li>
+                                </ul>
+                            </div>
+                            <div class="heritage-gallery">
+                                <div class="heritage-item" style="background-image: url('https://blogger.googleusercontent.com/img/a/AVvXsEiANKqsoCicFf0Jy--VHaDEuXswhkF77wt5ao-8g5zrNqObN591RTIr1laArOGxVDutRWQAdwvLqvEXOCGSbTunA5SydJ7fzuiPp-avY9PVTHgRBniyAxP-DlXvsCf4q2sGsfqRT2E0Dw6QHGhSjSEFwt6cdJK9Cn_0FcYYZNO6McZ4neMJEkROUfgk_w=w1200-h630-p-k-no-nu')"></div>
+                                <div class="heritage-item" style="background-image: url('https://blogger.googleusercontent.com/img/a/AVvXsEhRZjqLH9N2h6ymXO6vRWsA_UxCBnKhnEHJcgLZ2BDNkmXY3rMiJrArSZfpcw_S1BokC4vRQz0cgGLaqdinzS438brj0Jj03rFDsx1oYs6hl-YMtbPQx8jWjhsugu-x23iQ2E212OkEPePFOGXl4fIgCh97nhcfuMw9EtEzu4MRg1QA5bLfIdqPn6lR=w1200-h630-p-k-no-nu')"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- صفحة الاقتصاد التفصيلية -->
+    <div id="economy-detail" class="page">
+        <div class="page-header">
+            <div class="container">
+                <h2 class="economy-detail-title">الاقتصاد العُماني</h2>
+                <p class="economy-detail-subtitle">رؤية عُمان 2040 وتنويع مصادر الدخل</p>
+            </div>
+        </div>
+        
+        <div class="page-content">
+            <div class="container">
+                <a href="#" class="back-btn" id="back-from-economy"><i class="fas fa-arrow-right"></i> <span class="back-text">العودة إلى الاقتصاد</span></a>
+                
+                <div class="economy-detail">
+                    <div class="section-padding">
+                        <h3 class="section-title vision-title">رؤية عُمان 2040</h3>
+                        <div class="economy-content">
+                            <div class="economy-text">
+                                <p class="vision-text-1">تعد رؤية عُمان 2040 خارطة طريق للتنمية الاقتصادية والاجتماعية في السلطنة، وتهدف إلى تحقيق مجموعة من الأهداف الاستراتيجية:</p>
+                                <ul class="vision-list">
+                                    <li class="vision-item-1">تنويع القاعدة الاقتصادية وتقليل الاعتماد على النفط</li>
+                                    <li class="vision-item-2">تعزيز دور القطاع الخاص في الاقتصاد الوطني</li>
+                                    <li class="vision-item-3">تحسين بيئة الأعمال وجذب الاستثمارات الأجنبية</li>
+                                    <li class="vision-item-4">تنمية الموارد البشرية ورفع كفاءتها</li>
+                                    <li class="vision-item-5">تعزيز الابتكار والبحث العلمي</li>
+                                    <li class="vision-item-6">تحقيق الاستدامة البيئية</li>
+                                </ul>
+                                <p class="vision-text-2">تهدف الرؤية إلى رفع مساهمة القطاعات غير النفطية في الناتج المحلي الإجمالي، وتعزيز التنافسية العالمية للاقتصاد العُماني.</p>
+                            </div>
+                            <div class="economy-stats">
+                                <div class="stat-card">
+                                    <i class="fas fa-bullseye"></i>
+                                    <h3 class="stat-value">2040</h3>
+                                    <p class="stat-desc stat-vision-desc">الهدف الاستراتيجي</p>
+                                </div>
+                                <div class="stat-card">
+                                    <i class="fas fa-chart-line"></i>
+                                    <h3 class="stat-value">5.2%</h3>
+                                    <p class="stat-desc stat-growth-desc">معدل النمو المستهدف</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="section-padding" style="background-color: var(--light-bg);">
+                        <h3 class="section-title sectors-title">القطاعات الواعدة</h3>
+                        <div class="economy-content">
+                            <div class="economy-stats">
+                                <div class="stat-card">
+                                    <i class="fas fa-ship"></i>
+                                    <h3 class="stat-value stat-logistics-title">اللوجستيات</h3>
+                                    <p class="stat-desc stat-logistics-desc">الاستفادة من الموقع الاستراتيجي</p>
+                                </div>
+                                <div class="stat-card">
+                                    <i class="fas fa-camera"></i>
+                                    <h3 class="stat-value stat-tourism-title">السياحة</h3>
+                                    <p class="stat-desc stat-tourism-desc">تنمية السياحة الثقافية والطبيعية</p>
+                                </div>
+                            </div>
+                            <div class="economy-text">
+                                <p class="sectors-text-1">تعمل الحكومة العُمانية على تطوير عدة قطاعات واعدة لتحقيق التنويع الاقتصادي:</p>
+                                <ul class="sectors-list">
+                                    <li class="sector-item-1"><strong class="sector-strong-1">اللوجستيات:</strong> الاستفادة من الموقع الاستراتيجي لعُمان في مفترق الطرق التجارية العالمية.</li>
+                                    <li class="sector-item-2"><strong class="sector-strong-2">السياحة:</strong> تنمية السياحة الثقافية والطبيعية والترويج للمقومات السياحية الفريدة.</li>
+                                    <li class="sector-item-3"><strong class="sector-strong-3">التصنيع:</strong> تطوير الصناعات التحويلية والاستفادة من الموارد الطبيعية.</li>
+                                    <li class="sector-item-4"><strong class="sector-strong-4">الطاقة المتجددة:</strong> الاستثمار في الطاقة الشمسية وطاقة الرياح.</li>
+                                    <li class="sector-item-5"><strong class="sector-strong-5">الثروة السمكية:</strong> تنمية قطاع الصيد البحري وتربية الأحياء المائية.</li>
+                                    <li class="sector-item-6"><strong class="sector-strong-6">التعدين:</strong> استغلال الثروات المعدنية وتطوير صناعات التعدين.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- صفحة العيد الوطني التفصيلية -->
+    <div id="national-day-detail" class="page">
+        <div class="page-header">
+            <div class="container">
+                <h2 class="national-day-detail-title">العيد الوطني العُماني</h2>
+                <p class="national-day-detail-subtitle">احتفالات وطنية تجسد روح الوحدة والانتماء</p>
+            </div>
+        </div>
+        
+        <div class="page-content">
+            <div class="container">
+                <a href="#" class="back-btn" id="back-from-national-day"><i class="fas fa-arrow-right"></i> <span class="back-text">العودة إلى العيد الوطني</span></a>
+                
+                <div class="national-day-detail">
+                    <div class="section-padding">
+                        <h3 class="section-title history-title">تاريخ العيد الوطني</h3>
+                        <div class="celebration-info">
+                            <div class="celebration-text">
+                                <p class="history-text-1">يحتفل الشعب العُماني بالعيد الوطني في 20 نوفمبر من كل عام، وهو ذكرى تولي جلالة السلطان هيثم بن طارق - حفظه الله - مقاليد الحكم في البلاد عام 2020.</p>
+                                <p class="history-text-2">يمثل هذا اليوم منعطفاً تاريخياً في مسيرة عُمان الحديثة، حيث شهدت البلاد نهضة شاملة في جميع المجالات تحت قيادة السلطان هيثم بن طارق.</p>
+                                <p class="history-text-3">تشمل مظاهر الاحتفال بالعيد الوطني:</p>
+                                <ul class="history-list">
+                                    <li class="history-item-1">رفع العلم العُماني على جميع المباني الحكومية والخاصة</li>
+                                    <li class="history-item-2">إطلاق الألعاب النارية في مختلف الولايات</li>
+                                    <li class="history-item-3">إقامة الحفلات الغنائية والفنية</li>
+                                    <li class="history-item-4">تنظيم المسيرات والاستعراضات</li>
+                                    <li class="history-item-5">عروض الفنون الشعبية والتراثية</li>
+                                </ul>
+                            </div>
+                            <div class="celebration-media">
+                                <i class="fas fa-images"></i>
+                                <h3>معرض الصور الاحتفالي</h3>
+                                <p>شاهد أجمل اللحظات من احتفالات العيد الوطني</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- تذييل الصفحة -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-about-title">عن عُمان</h3>
+                    <p class="footer-about-text">سلطنة عُمان هي دولة عربية تقع في غرب آسيا وتشكل المرتبة الثالثة من حيث المساحة في شبه الجزيرة العربية.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-links-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><span class="footer-link-text">الرئيسية</span></a></li>
+                        <li><a href="#governorates"><span class="footer-link-text">المحافظات</span></a></li>
+                        <li><a href="#national-day"><span class="footer-link-text">العيد الوطني</span></a></li>
+                        <li><a href="#heritage"><span class="footer-link-text">التراث</span></a></li>
+                        <li><a href="#tourism"><span class="footer-link-text">السياحة</span></a></li>
+                        <li><a href="#economy"><span class="footer-link-text">الاقتصاد</span></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-contact-title">اتصل بنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@oman.om</p>
+                    <p><i class="fas fa-phone"></i> +968 XXXX XXXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <span class="footer-address">مسقط، سلطنة عُمان</span></p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p class="copyright-text">&copy; 2025 جميع الحقوق محفوظة - محمد المكتومي</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // بيانات المحافظات
+        const governorates = [
+            {
+                name: "محافظة مسقط",
+                description: "العاصمة وأهم مركز اقتصادي وإداري في السلطنة. تضم العديد من المعالم التاريخية والحديثة.",
+                image: "https://q11om.wordpress.com/wp-content/uploads/2017/11/bmvh.jpg",
+                nameEn: "Muscat Governorate",
+                descriptionEn: "The capital and most important economic and administrative center in the Sultanate. It includes many historical and modern landmarks."
+            },
+            {
+                name: "محافظة ظفار",
+                description: "تشتهر بمناخها الموسمي المعروف بالخريف، وتضم مواقع أثرية مهمة مثل مدينة البليد الأثرية.",
+                image: "https://cdn4.premiumread.com/?url=https://omandaily.om/omandaily/uploads/images/2023/08/23/2418177.jpg&w=1000&q=72&f=jpg&t=1",
+                nameEn: "Dhofar Governorate",
+                descriptionEn: "Famous for its seasonal climate known as Khareef, and includes important archaeological sites such as the ancient city of Al-Baleed."
+            },
+            {
+                name: "محافظة مسندم",
+                description: "تقع في أقصى شمال السلطنة وتطل على مضيق هرمز، وتتميز بتضاريسها الجبلية الخلابة.",
+                image: "https://cdn4.premiumread.com/?url=https://omandaily.om/omandaily/uploads/images/2023/11/07/2486038.jpeg&w=1000&q=72&f=jpg&t=1",
+                nameEn: "Musandam Governorate",
+                descriptionEn: "Located in the far north of the Sultanate and overlooks the Strait of Hormuz, characterized by its picturesque mountainous terrain."
+            },
+            {
+                name: "محافظة البريمي",
+                description: "تقع على الحدود مع الإمارات العربية المتحدة، وتشتهر بوجود العديد من القلاع والحصون.",
+                image: "https://omannews.gov.om/images/topics/pictures/moi456599744.jpg",
+                nameEn: "Al Buraimi Governorate",
+                descriptionEn: "Located on the border with the United Arab Emirates, famous for the presence of many forts and castles."
+            },
+            {
+                name: "محافظة الداخلية",
+                description: "تضم العديد من الواحات والقلاع التاريخية مثل قلعة نزوى وقلعة بهلاء.",
+                image: "https://www.omaninfo.om/images/mainsections/category/jabal2.jpg",
+                nameEn: "Ad Dakhiliyah Governorate",
+                descriptionEn: "Includes many oases and historical forts such as Nizwa Fort and Bahla Fort."
+            },
+            {
+                name: "محافظة شمال الباطنة",
+                description: "تطل على بحر عمان وتضم العديد من المدن الساحلية والمناطق الزراعية.",
+                image: "https://om.sakan.co/blog/wp-content/webp-express/webp-images/uploads/2021/11/%D8%A3%D9%81%D8%B6%D9%84-10-%D8%A7%D9%85%D8%A7%D9%83%D9%86-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D9%86%D8%A9-%D8%AA%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9.jpg.webp",
+                nameEn: "North Al Batinah Governorate",
+                descriptionEn: "Overlooking the Sea of Oman and includes many coastal cities and agricultural areas."
+            }
+        ];
+
+        // بيانات المعالم السياحية
+        const tourismSites = [
+            {
+                name: "جبل شمس",
+                description: "أعلى قمة جبلية في عُمان، تشتهر بشروق الشمس الرائع وإطلالتها البانورامية.",
+                image: "https://peregrinetreks.com/wp-content/uploads/2024/09/Al-Hajar-mountains.webp",
+                nameEn: "Jebel Shams",
+                descriptionEn: "The highest mountain peak in Oman, famous for its stunning sunrise and panoramic views."
+            },
+            {
+                name: "خور المغسيل",
+                description: "منطقة ساحلية خلابة تشتهر بنافورات المياه الطبيعية التي تندفع من بين الصخور.",
+                image: "https://cdn.arabsstock.com/uploads/images/23156/a-of-mughsail-beach-in-thumbnail-23156.webp",
+                nameEn: "Mughsail Bay",
+                descriptionEn: "A picturesque coastal area famous for natural water fountains that gush from between the rocks."
+            },
+            {
+                name: "سوق مطرح",
+                description: "سوق تقليدي يعج بالحركة ويبيع البخور والفضيات والأزياء التقليدية والحرف اليدوية.",
+                image: "https://media.safarway.com/content/2afb48e1-5c0d-42df-b005-01d2c168f7f0_lg.jpg",
+                nameEn: "Muttrah Souq",
+                descriptionEn: "A traditional market bustling with activity selling incense, silverware, traditional clothing and handicrafts."
+            },
+            {
+                name: "خور روري",
+                description: "موقع أثري يعود إلى القرن الأول قبل الميلاد، مدرج على قائمة اليونسكو للتراث العالمي.",
+                image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Khor_Rori_1.jpg/1200px-Khor_Rori_1.jpg",
+                nameEn: "Khor Rori",
+                descriptionEn: "An archaeological site dating back to the 1st century BC, listed on the UNESCO World Heritage List."
+            },
+            {
+                name: "وادي شاب",
+                description: "وادي خلاب في محافظة ظفار يتميز بشلالاته الطبيعية وحوض السباحة الفريد.",
+                image: "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2020/07/30/images/161140.jpg",
+                nameEn: "Wadi Shab",
+                descriptionEn: "A stunning valley in Dhofar Governorate known for its natural waterfalls and unique swimming pool."
+            },
+            {
+                name: "قلعة نزوى",
+                description: "إحدى أقدم القلاع في عُمان، بُنيت في القرن السابع عشر وتعتبر من أهم المعالم التاريخية.",
+                image: "https://peregrinetreks.com/wp-content/uploads/2024/09/Nizwa-Fort.webp",
+                nameEn: "Nizwa Fort",
+                descriptionEn: "One of the oldest forts in Oman, built in the 17th century and considered one of the most important historical landmarks."
+            }
+        ];
+
+        // بيانات الترجمة
+        const translations = {
+            ar: {
+                // العناوين الرئيسية
+                "logo-text": "عُمان",
+                "logo-title": "سلطنة عُمان",
+                "hero-title": "مرحباً بكم في سلطنة عُمان",
+                "hero-subtitle": "بلد السلام والتراث والتطور، حيث تلتقي الأصالة بالمعاصرة في تناغم رائع",
+                "explore-btn": "استكشف عُمان",
+                
+                // التنقل
+                "nav-home": "الرئيسية",
+                "nav-governorates": "المحافظات",
+                "nav-national-day": "العيد الوطني",
+                "nav-heritage": "التراث",
+                "nav-tourism": "السياحة",
+                "nav-economy": "الاقتصاد",
+                "nav-contact": "اتصل بنا",
+                
+                // العناوين
+                "governorates-title": "محافظات سلطنة عُمان",
+                "national-day-title": "العيد الوطني العُماني",
+                "heritage-title": "التراث العُماني",
+                "tourism-title": "السياحة في عُمان",
+                "economy-title": "الاقتصاد العُماني",
+                
+                // النصوص
+                "national-day-text-1": "يحتفل الشعب العُماني بالعيد الوطني في 20 نوفمبر من كل عام، وهو ذكرى تولي جلالة السلطان هيثم بن طارق - حفظه الله - مقاليد الحكم في البلاد.",
+                "national-day-text-2": "يعتبر هذا اليوم مناسبة وطنية غالية على قلوب جميع العُمانيين، حيث تتزين الشوارع والمباني بالأعلام والزينة، وتقام الاحتفالات والفعاليات في جميع أنحاء السلطنة.",
+                "national-day-text-3": "تشمل الاحتفالات بالعيد الوطني:",
+                "celebration-item-1": "العروض العسكرية والاستعراضات",
+                "celebration-item-2": "العروض الفلكلورية والتراثية",
+                "celebration-item-3": "المسابقات الثقافية والرياضية",
+                "celebration-item-4": "الألعاب النارية والحفلات الموسيقية",
+                "celebration-item-5": "المعارض الفنية والتراثية",
+                "national-day-btn": "اعرف المزيد",
+                
+                "heritage-text-1": "يتميز التراث العُماني بتنوعه وغناه، حيث يحافظ العُمانيون على تقاليدهم وهويتهم الثقافية عبر الأجيال. تشمل مظاهر التراث:",
+                "heritage-item-1": "الحرف التقليدية مثل صناعة الفخار والنسيج والفضيات",
+                "heritage-item-2": "العمارة العُمانية المميزة في القلاع والحصون",
+                "heritage-item-3": "الموسيقى والفنون الشعبية مثل الرزحة والعازي",
+                "heritage-item-4": "الأزياء التقليدية مثل الدشداشة والعباءة",
+                "heritage-item-5": "المأكولات الشعبية مثل الشواء والهريس",
+                "heritage-text-2": "تولي الحكومة العُمانية اهتماماً كبيراً للحفاظ على التراث الثقافي من خلال المتاحف والمهرجانات والأنشطة الثقافية المختلفة.",
+                "heritage-btn": "استكشف التراث",
+                
+                "economy-text-1": "يشهد الاقتصاد العُماني تطوراً ملحوظاً في إطار رؤية عُمان 2040 التي تهدف إلى تنويع مصادر الدخل وتقليل الاعتماد على النفط.",
+                "economy-text-2": "تشمل القطاعات الاقتصادية الرئيسية في عُمان:",
+                "economy-item-1": "قطاع النفط والغاز الذي يشكل العمود الفقري للاقتصاد",
+                "economy-item-2": "السياحة والتراث الثقافي",
+                "economy-item-3": "اللوجستيات والنقل",
+                "economy-item-4": "الصناعة والتصنيع",
+                "economy-item-5": "الزراعة والثروة السمكية",
+                "economy-item-6": "التعدين والموارد الطبيعية",
+                "economy-text-3": "تسعى الحكومة العُمانية إلى جذب الاستثمارات الأجنبية وتطوير البنية التحتية لتحقيق نمو اقتصادي مستدام.",
+                "economy-btn": "اعرف المزيد",
+                
+                // الإحصائيات
+                "stat-oil-desc": "مساهمة النفط في الناتج المحلي",
+                "stat-tourists-desc": "عدد السياح سنوياً",
+                "stat-industry-desc": "مساهمة الصناعة في الناتج المحلي",
+                "stat-fish-desc": "طن من الأسماك سنوياً",
+                "stat-vision-desc": "الهدف الاستراتيجي",
+                "stat-growth-desc": "معدل النمو المستهدف",
+                "stat-logistics-title": "اللوجستيات",
+                "stat-logistics-desc": "الاستفادة من الموقع الاستراتيجي",
+                "stat-tourism-title": "السياحة",
+                "stat-tourism-desc": "تنمية السياحة الثقافية والطبيعية",
+                
+                // التذييل
+                "footer-about-title": "عن عُمان",
+                "footer-about-text": "سلطنة عُمان هي دولة عربية تقع في غرب آسيا وتشكل المرتبة الثالثة من حيث المساحة في شبه الجزيرة العربية.",
+                "footer-links-title": "روابط سريعة",
+                "footer-contact-title": "اتصل بنا",
+                "footer-address": "مسقط، سلطنة عُمان",
+                "copyright-text": "© 2025 جميع الحقوق محفوظة - محمد المكتومي",
+                
+                // صفحات تفصيلية
+                "back-text": "العودة إلى التراث",
+                "heritage-detail-title": "التراث العُماني",
+                "heritage-detail-subtitle": "اكتشف ثراء التراث الثقافي العُماني وتنوعه",
+                "crafts-title": "الحرف التقليدية",
+                "crafts-text-1": "تعتبر الحرف التقليدية في عُمان جزءاً لا يتجزأ من الهوية الوطنية، حيث تمثل تراثاً حياً ينقله الأجداد إلى الأحفاد. تشمل هذه الحرف:",
+                "craft-strong-1": "صناعة الفخار:",
+                "craft-item-1": "تتركز في ولاية بهلاء حيث يصنع الفخار بأشكل وأحجام مختلفة باستخدام الطين المحلي.",
+                "craft-strong-2": "صناعة النسيج:",
+                "craft-item-2": "تشتهر بها ولاية نزوى وولايات أخرى، حيث يتم نسج الأقمشة القطنية والصوفية باستخدام الأنوال التقليدية.",
+                "craft-strong-3": "صناعة الحلي والفضيات:",
+                "craft-item-3": "تميزت بها ولاية صحار، حيث يصنع الحرفيون الخواتم والأساور والخناجر المزخرفة.",
+                "craft-strong-4": "صناعة السفن:",
+                "craft-item-4": "تمثل تراثاً بحرياً عريقاً في ولاية صور وولايات الساحل، حيث يتم بناء السفن الخشبية باستخدام تقنيات تقليدية.",
+                "arts-title": "الفنون الشعبية",
+                "arts-text-1": "تتميز الفنون الشعبية العُمانية بتنوعها وارتباطها بالمناسبات الاجتماعية والدينية. من أبرز هذه الفنون:",
+                "art-strong-1": "الرزحة:",
+                "art-item-1": "فن حربي يؤدى بالسيوف والطبول، ويرتبط بالمناسبات الوطنية والدينية.",
+                "art-strong-2": "العازي:",
+                "art-item-2": "فن شعري غنائي يمجد البطولة والشجاعة، ويؤدى في المناسبات الخاصة.",
+                "art-strong-3": "التغرود:",
+                "art-item-3": "فن إبل تراثي مرتبط بتربية الإبل والمناسبات المرتبطة بها.",
+                "art-strong-4": "الهمبل:",
+                "art-item-4": "فن نسائي يؤدى في الأعراس والمناسبات النسائية.",
+                "food-title": "المأكولات الشعبية",
+                "food-text-1": "تتميز المأكولات العُمانية بنكهاتها الفريدة ومكوناتها المحلية التي تعكس البيئة والثقافة العُمانية:",
+                "food-strong-1": "الهريس:",
+                "food-item-1": "طبق شعبي يصنع من القمح واللحم المطبوخ لفترة طويلة.",
+                "food-strong-2": "الشواء:",
+                "food-item-2": "لحم مشوي بطريقة تقليدية مع تتبيلة خاصة.",
+                "food-strong-3": "المقلو:",
+                "food-item-3": "أرز مطبوخ مع اللحم أو الدجاج والبهارات العُمانية.",
+                "food-strong-4": "الخبز العُماني:",
+                "food-item-4": "خبز رقيق يطهى على الصاج ويقدم مع مختلف الأطباق.",
+                
+                "economy-detail-title": "الاقتصاد العُماني",
+                "economy-detail-subtitle": "رؤية عُمان 2040 وتنويع مصادر الدخل",
+                "vision-title": "رؤية عُمان 2040",
+                "vision-text-1": "تعد رؤية عُمان 2040 خارطة طريق للتنمية الاقتصادية والاجتماعية في السلطنة، وتهدف إلى تحقيق مجموعة من الأهداف الاستراتيجية:",
+                "vision-item-1": "تنويع القاعدة الاقتصادية وتقليل الاعتماد على النفط",
+                "vision-item-2": "تعزيز دور القطاع الخاص في الاقتصاد الوطني",
+                "vision-item-3": "تحسين بيئة الأعمال وجذب الاستثمارات الأجنبية",
+                "vision-item-4": "تنمية الموارد البشرية ورفع كفاءتها",
+                "vision-item-5": "تعزيز الابتكار والبحث العلمي",
+                "vision-item-6": "تحقيق الاستدامة البيئية",
+                "vision-text-2": "تهدف الرؤية إلى رفع مساهمة القطاعات غير النفطية في الناتج المحلي الإجمالي، وتعزيز التنافسية العالمية للاقتصاد العُماني.",
+                "sectors-title": "القطاعات الواعدة",
+                "sectors-text-1": "تعمل الحكومة العُمانية على تطوير عدة قطاعات واعدة لتحقيق التنويع الاقتصادي:",
+                "sector-strong-1": "اللوجستيات:",
+                "sector-item-1": "الاستفادة من الموقع الاستراتيجي لعُمان في مفترق الطرق التجارية العالمية.",
+                "sector-strong-2": "السياحة:",
+                "sector-item-2": "تنمية السياحة الثقافية والطبيعية والترويج للمقومات السياحية الفريدة.",
+                "sector-strong-3": "التصنيع:",
+                "sector-item-3": "تطوير الصناعات التحويلية والاستفادة من الموارد الطبيعية.",
+                "sector-strong-4": "الطاقة المتجددة:",
+                "sector-item-4": "الاستثمار في الطاقة الشمسية وطاقة الرياح.",
+                "sector-strong-5": "الثروة السمكية:",
+                "sector-item-5": "تنمية قطاع الصيد البحري وتربية الأحياء المائية.",
+                "sector-strong-6": "التعدين:",
+                "sector-item-6": "استغلال الثروات المعدنية وتطوير صناعات التعدين.",
+                
+                "national-day-detail-title": "العيد الوطني العُماني",
+                "national-day-detail-subtitle": "احتفالات وطنية تجسد روح الوحدة والانتماء",
+                "history-title": "تاريخ العيد الوطني",
+                "history-text-1": "يحتفل الشعب العُماني بالعيد الوطني في 20 نوفمبر من كل عام، وهو ذكرى تولي جلالة السلطان هيثم بن طارق - حفظه الله - مقاليد الحكم في البلاد عام 2020.",
+                "history-text-2": "يمثل هذا اليوم منعطفاً تاريخياً في مسيرة عُمان الحديثة، حيث شهدت البلاد نهضة شاملة في جميع المجالات تحت قيادة السلطان هيثم بن طارق.",
+                "history-text-3": "تشمل مظاهر الاحتفال بالعيد الوطني:",
+                "history-item-1": "رفع العلم العُماني على جميع المباني الحكومية والخاصة",
+                "history-item-2": "إطلاق الألعاب النارية في مختلف الولايات",
+                "history-item-3": "إقامة الحفلات الغنائية والفنية",
+                "history-item-4": "تنظيم المسيرات والاستعراضات",
+                "history-item-5": "عروض الفنون الشعبية والتراثية"
+            },
+            en: {
+                // Main titles
+                "logo-text": "Oman",
+                "logo-title": "Sultanate of Oman",
+                "hero-title": "Welcome to the Sultanate of Oman",
+                "hero-subtitle": "A country of peace, heritage and development, where authenticity meets modernity in perfect harmony",
+                "explore-btn": "Explore Oman",
+                
+                // Navigation
+                "nav-home": "Home",
+                "nav-governorates": "Governorates",
+                "nav-national-day": "National Day",
+                "nav-heritage": "Heritage",
+                "nav-tourism": "Tourism",
+                "nav-economy": "Economy",
+                "nav-contact": "Contact Us",
+                
+                // Section titles
+                "governorates-title": "Governorates of Oman",
+                "national-day-title": "Omani National Day",
+                "heritage-title": "Omani Heritage",
+                "tourism-title": "Tourism in Oman",
+                "economy-title": "Omani Economy",
+                
+                // Texts
+                "national-day-text-1": "The Omani people celebrate National Day on November 20th of each year, commemorating the accession of His Majesty Sultan Haitham bin Tariq - may God protect him - to the throne of the country.",
+                "national-day-text-2": "This day is considered a precious national occasion for all Omanis, where streets and buildings are decorated with flags and ornaments, and celebrations and events are held throughout the Sultanate.",
+                "national-day-text-3": "National Day celebrations include:",
+                "celebration-item-1": "Military displays and parades",
+                "celebration-item-2": "Folklore and heritage performances",
+                "celebration-item-3": "Cultural and sports competitions",
+                "celebration-item-4": "Fireworks and musical concerts",
+                "celebration-item-5": "Art and heritage exhibitions",
+                "national-day-btn": "Learn More",
+                
+                "heritage-text-1": "Omani heritage is characterized by its diversity and richness, as Omanis preserve their traditions and cultural identity across generations. Heritage manifestations include:",
+                "heritage-item-1": "Traditional crafts such as pottery, textiles and silverware",
+                "heritage-item-2": "Distinctive Omani architecture in forts and castles",
+                "heritage-item-3": "Music and folk arts such as Razha and Aazi",
+                "heritage-item-4": "Traditional clothing such as Dishdasha and Abaya",
+                "heritage-item-5": "Popular foods such as Shuwa and Harees",
+                "heritage-text-2": "The Omani government pays great attention to preserving cultural heritage through museums, festivals and various cultural activities.",
+                "heritage-btn": "Explore Heritage",
+                
+                "economy-text-1": "The Omani economy is witnessing remarkable development within the framework of Oman Vision 2040, which aims to diversify income sources and reduce dependence on oil.",
+                "economy-text-2": "The main economic sectors in Oman include:",
+                "economy-item-1": "Oil and gas sector which forms the backbone of the economy",
+                "economy-item-2": "Tourism and cultural heritage",
+                "economy-item-3": "Logistics and transportation",
+                "economy-item-4": "Industry and manufacturing",
+                "economy-item-5": "Agriculture and fisheries",
+                "economy-item-6": "Mining and natural resources",
+                "economy-text-3": "The Omani government seeks to attract foreign investments and develop infrastructure to achieve sustainable economic growth.",
+                "economy-btn": "Learn More",
+                
+                // Statistics
+                "stat-oil-desc": "Oil contribution to GDP",
+                "stat-tourists-desc": "Number of tourists annually",
+                "stat-industry-desc": "Industry contribution to GDP",
+                "stat-fish-desc": "Tons of fish annually",
+                "stat-vision-desc": "Strategic goal",
+                "stat-growth-desc": "Target growth rate",
+                "stat-logistics-title": "Logistics",
+                "stat-logistics-desc": "Benefiting from strategic location",
+                "stat-tourism-title": "Tourism",
+                "stat-tourism-desc": "Developing cultural and natural tourism",
+                
+                // Footer
+                "footer-about-title": "About Oman",
+                "footer-about-text": "The Sultanate of Oman is an Arab country located in Western Asia and ranks third in terms of area in the Arabian Peninsula.",
+                "footer-links-title": "Quick Links",
+                "footer-contact-title": "Contact Us",
+                "footer-address": "Muscat, Sultanate of Oman",
+                "copyright-text": "© 2025 All rights reserved - Mohammed Al-Maktoumi",
+                
+                // Detail pages
+                "back-text": "Back to Heritage",
+                "heritage-detail-title": "Omani Heritage",
+                "heritage-detail-subtitle": "Discover the richness and diversity of Omani cultural heritage",
+                "crafts-title": "Traditional Crafts",
+                "crafts-text-1": "Traditional crafts in Oman are an integral part of the national identity, representing a living heritage passed down from ancestors to descendants. These crafts include:",
+                "craft-strong-1": "Pottery making:",
+                "craft-item-1": "Concentrated in Bahla where pottery is made in various shapes and sizes using local clay.",
+                "craft-strong-2": "Textile industry:",
+                "craft-item-2": "Famous in Nizwa and other states, where cotton and wool fabrics are woven using traditional looms.",
+                "craft-strong-3": "Jewelry and silverware:",
+                "craft-item-3": "Distinguished in Sohar, where craftsmen make rings, bracelets and decorated daggers.",
+                "craft-strong-4": "Shipbuilding:",
+                "craft-item-4": "Represents a maritime heritage in Sur and coastal states, where wooden ships are built using traditional techniques.",
+                "arts-title": "Folk Arts",
+                "arts-text-1": "Omani folk arts are distinguished by their diversity and connection to social and religious occasions. Among the most prominent of these arts are:",
+                "art-strong-1": "Razha:",
+                "art-item-1": "A war art performed with swords and drums, associated with national and religious occasions.",
+                "art-strong-2": "Aazi:",
+                "art-item-2": "A poetic lyrical art that glorifies heroism and courage, performed on special occasions.",
+                "art-strong-3": "Taghrud:",
+                "art-item-3": "A camel heritage art associated with camel breeding and related occasions.",
+                "art-strong-4": "Hambel:",
+                "art-item-4": "A women's art performed at weddings and women's gatherings.",
+                "food-title": "Traditional Foods",
+                "food-text-1": "Omani cuisine is distinguished by its unique flavors and local ingredients that reflect the Omani environment and culture:",
+                "food-strong-1": "Harees:",
+                "food-item-1": "A popular dish made from wheat and meat cooked for a long time.",
+                "food-strong-2": "Shuwa:",
+                "food-item-2": "Grilled meat in a traditional way with a special marinade.",
+                "food-strong-3": "Maqlou:",
+                "food-item-3": "Rice cooked with meat or chicken and Omani spices.",
+                "food-strong-4": "Omani bread:",
+                "food-item-4": "Thin bread cooked on a griddle and served with various dishes.",
+                
+                "economy-detail-title": "Omani Economy",
+                "economy-detail-subtitle": "Oman Vision 2040 and Income Source Diversification",
+                "vision-title": "Oman Vision 2040",
+                "vision-text-1": "Oman Vision 2040 is a roadmap for economic and social development in the Sultanate, aiming to achieve a set of strategic objectives:",
+                "vision-item-1": "Diversifying the economic base and reducing dependence on oil",
+                "vision-item-2": "Enhancing the role of the private sector in the national economy",
+                "vision-item-3": "Improving the business environment and attracting foreign investments",
+                "vision-item-4": "Developing human resources and raising their efficiency",
+                "vision-item-5": "Promoting innovation and scientific research",
+                "vision-item-6": "Achieving environmental sustainability",
+                "vision-text-2": "The vision aims to increase the contribution of non-oil sectors to the gross domestic product and enhance the global competitiveness of the Omani economy.",
+                "sectors-title": "Promising Sectors",
+                "sectors-text-1": "The Omani government is working to develop several promising sectors to achieve economic diversification:",
+                "sector-strong-1": "Logistics:",
+                "sector-item-1": "Benefiting from Oman's strategic location at the crossroads of global trade routes.",
+                "sector-strong-2": "Tourism:",
+                "sector-item-2": "Developing cultural and natural tourism and promoting unique tourist attractions.",
+                "sector-strong-3": "Manufacturing:",
+                "sector-item-3": "Developing transformative industries and benefiting from natural resources.",
+                "sector-strong-4": "Renewable Energy:",
+                "sector-item-4": "Investing in solar and wind energy.",
+                "sector-strong-5": "Fisheries:",
+                "sector-item-5": "Developing the fishing sector and aquaculture.",
+                "sector-strong-6": "Mining:",
+                "sector-item-6": "Exploiting mineral wealth and developing mining industries.",
+                
+                "national-day-detail-title": "Omani National Day",
+                "national-day-detail-subtitle": "National celebrations embodying the spirit of unity and belonging",
+                "history-title": "History of National Day",
+                "history-text-1": "The Omani people celebrate National Day on November 20th of each year, commemorating the accession of His Majesty Sultan Haitham bin Tariq - may God protect him - to the throne of the country in 2020.",
+                "history-text-2": "This day represents a historical turning point in Oman's modern journey, as the country witnessed comprehensive renaissance in all fields under the leadership of Sultan Haitham bin Tariq.",
+                "history-text-3": "Manifestations of National Day celebration include:",
+                "history-item-1": "Raising the Omani flag on all government and private buildings",
+                "history-item-2": "Launching fireworks in various states",
+                "history-item-3": "Holding singing and artistic parties",
+                "history-item-4": "Organizing marches and parades",
+                "history-item-5": "Folk and heritage arts performances"
+            }
+        };
+
+        // تهيئة الصفحة
+        document.addEventListener('DOMContentLoaded', function() {
+            // تحميل المحافظات
+            loadGovernorates();
+            
+            // تحميل المعالم السياحية
+            loadTourismSites();
+            
+            // إعداد التنقل المتنقل
+            setupMobileMenu();
+            
+            // إعداد التنقل السلس
+            setupSmoothScroll();
+            
+            // إعداد تبديل اللغة
+            setupLanguageToggle();
+            
+            // إعداد تأثيرات التمرير
+            setupScrollEffects();
+            
+            // إعداد أزرار التنقل التفصيلي
+            setupDetailButtons();
+        });
+
+        // تحميل المحافظات في الشبكة
+        function loadGovernorates() {
+            const grid = document.querySelector('.governorate-grid');
+            grid.innerHTML = '';
+            
+            governorates.forEach(gov => {
+                const card = document.createElement('div');
+                card.className = 'governorate-card';
+                card.innerHTML = `
+                    <div class="governorate-img" style="background-image: url('${gov.image}')"></div>
+                    <div class="governorate-content">
+                        <h3 class="governorate-name">${gov.name}</h3>
+                        <p class="governorate-desc">${gov.description}</p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // تحميل المعالم السياحية
+        function loadTourismSites() {
+            const grid = document.querySelector('.tourism-grid');
+            grid.innerHTML = '';
+            
+            tourismSites.forEach(site => {
+                const card = document.createElement('div');
+                card.className = 'tourism-card';
+                card.innerHTML = `
+                    <div class="tourism-img" style="background-image: url('${site.image}')"></div>
+                    <div class="tourism-content">
+                        <h3 class="tourism-name">${site.name}</h3>
+                        <p class="tourism-desc">${site.description}</p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // إعداد القائمة المتنقلة
+        function setupMobileMenu() {
+            const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+            const navLinks = document.querySelector('.nav-links');
+            
+            mobileMenuToggle.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+            });
+            
+            // إغلاق القائمة عند النقر على رابط
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+
+        // إعداد التنقل السلس
+        function setupSmoothScroll() {
+            // إضافة مستمعي الأحداث لجميع الروابط في القائمة
+            document.querySelectorAll('.nav-links a, .footer-links a, .back-btn').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    
+                    // إذا كان الرابط يشير إلى صفحة رئيسية
+                    if (targetId.startsWith('#') && targetId !== '#contact') {
+                        const targetElement = document.querySelector(targetId);
+                        
+                        if (targetElement) {
+                            // إزالة النشاط من جميع عناصر القائمة
+                            document.querySelectorAll('.nav-links li').forEach(item => {
+                                item.classList.remove('active');
+                            });
+                            
+                            // إضافة النشاط للعنصر الحالي
+                            if (this.parentElement.classList.contains('nav-links')) {
+                                this.parentElement.classList.add('active');
+                            }
+                            
+                            // إخفاء جميع الصفحات وإظهار الصفحة الرئيسية فقط
+                            document.querySelectorAll('.page').forEach(page => {
+                                page.classList.remove('active');
+                            });
+                            document.getElementById('home').classList.add('active');
+                            
+                            // التمرير السلس إلى القسم المطلوب
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+        }
+
+        // إعداد تبديل اللغة
+        function setupLanguageToggle() {
+            const langToggle = document.getElementById('langToggle');
+            const html = document.documentElement;
+            let currentLang = 'ar';
+            
+            langToggle.addEventListener('click', function() {
+                if (currentLang === 'ar') {
+                    currentLang = 'en';
+                    html.dir = 'ltr';
+                    html.lang = 'en';
+                    langToggle.textContent = 'AR';
+                } else {
+                    currentLang = 'ar';
+                    html.dir = 'rtl';
+                    html.lang = 'ar';
+                    langToggle.textContent = 'EN';
+                }
+                
+                // تحديث جميع النصوص
+                updateContentLanguage(currentLang);
+            });
+        }
+
+        // تحديث المحتوى بناءً على اللغة المحددة
+        function updateContentLanguage(lang) {
+            const translation = translations[lang];
+            
+            // تحديث جميع العناصر التي تحتوي على فئات نصية
+            Object.keys(translation).forEach(key => {
+                const elements = document.querySelectorAll(`.${key}`);
+                if (elements.length > 0) {
+                    elements.forEach(element => {
+                        if (element.tagName === 'STRONG') {
+                            // تحديث النص داخل العناصر القوية
+                            element.textContent = translation[key];
+                        } else {
+                            element.textContent = translation[key];
+                        }
+                    });
+                }
+            });
+            
+            // تحديث المحافظات
+            const governorateNames = document.querySelectorAll('.governorate-name');
+            const governorateDescs = document.querySelectorAll('.governorate-desc');
+            
+            governorates.forEach((gov, index) => {
+                if (governorateNames[index]) {
+                    governorateNames[index].textContent = lang === 'ar' ? gov.name : gov.nameEn;
+                }
+                if (governorateDescs[index]) {
+                    governorateDescs[index].textContent = lang === 'ar' ? gov.description : gov.descriptionEn;
+                }
+            });
+            
+            // تحديث المعالم السياحية
+            const tourismNames = document.querySelectorAll('.tourism-name');
+            const tourismDescs = document.querySelectorAll('.tourism-desc');
+            
+            tourismSites.forEach((site, index) => {
+                if (tourismNames[index]) {
+                    tourismNames[index].textContent = lang === 'ar' ? site.name : site.nameEn;
+                }
+                if (tourismDescs[index]) {
+                    tourismDescs[index].textContent = lang === 'ar' ? site.description : site.descriptionEn;
+                }
+            });
+        }
+
+        // إعداد تأثيرات التمرير
+        function setupScrollEffects() {
+            // إضافة تأثيرات للعناصر عند التمرير
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // تطبيق التأثير على البطاقات
+            document.querySelectorAll('.governorate-card, .tourism-card, .stat-card').forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(card);
+            });
+            
+            // تطبيق التأثير على العناصر الأخرى
+            document.querySelectorAll('.celebration-text, .celebration-media, .heritage-text, .heritage-gallery, .economy-text, .economy-stats').forEach(el => {
+                el.style.opacity = 0;
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(el);
+            });
+        }
+
+        // إعداد أزرار التنقل التفصيلي
+        function setupDetailButtons() {
+            // زر "استكشف التراث"
+            document.getElementById('heritage-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                showPage('heritage-detail');
+            });
+            
+            // زر "اعرف المزيد" في قسم الاقتصاد
+            document.getElementById('economy-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                showPage('economy-detail');
+            });
+            
+            // زر "اعرف المزيد" في قسم العيد الوطني
+            document.getElementById('national-day-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                showPage('national-day-detail');
+            });
+            
+            // أزرار العودة
+            document.getElementById('back-from-heritage').addEventListener('click', function(e) {
+                e.preventDefault();
+                showPage('home');
+                // التمرير إلى قسم التراث
+                setTimeout(() => {
+                    document.getElementById('heritage').scrollIntoView({behavior: 'smooth'});
+                }, 100);
+            });
+            
+            document.getElementById('back-from-economy').addEventListener('click', function(e) {
+                e.preventDefault();
+                showPage('home');
+                // التمرير إلى قسم الاقتصاد
+                setTimeout(() => {
+                    document.getElementById('economy').scrollIntoView({behavior: 'smooth'});
+                }, 100);
+            });
+            
+            document.getElementById('back-from-national-day').addEventListener('click', function(e) {
+                e.preventDefault();
+                showPage('home');
+                // التمرير إلى قسم العيد الوطني
+                setTimeout(() => {
+                    document.getElementById('national-day').scrollIntoView({behavior: 'smooth'});
+                }, 100);
+            });
+        }
+
+        // وظيفة لإظهار صفحة محددة
+        function showPage(pageId) {
+            // إخفاء جميع الصفحات
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // إظهار الصفحة المطلوبة
+            document.getElementById(pageId).classList.add('active');
+            
+            // التمرير إلى أعلى الصفحة
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
